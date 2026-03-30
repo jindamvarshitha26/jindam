@@ -16,3 +16,6 @@ This is a Flask-based weather application that shows real-time weather data.
 1. Install dependencies
 2. Run app.py
 3. Open localhost
+
+ ## 🌐 Live Demo
+https://varshitha11.pythonanywhere.com/
